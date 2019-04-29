@@ -1,2 +1,2 @@
 * [Home](https://github.com/easypass/MySpesJournal/wiki/Home)
-* Home: Windows
+  * [Windows](https://github.com/easypass/MySpesJournal/wiki/Windows)
