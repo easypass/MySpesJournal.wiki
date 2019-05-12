@@ -18,7 +18,13 @@
 [모바일랩](https://www.youtube.com/watch?v=4QxBhwNGTFQ)님은 RUFUS를 이용하여 BIOS와 UEFI용 메인보드 모두에 적용 가능한 듀얼 부팅 USB 제작 방법을 소개하였다.  
 [이후근](https://blog.naver.com/metalfor/220646824575)님은 UltraISO를 이용하여 BIOS와 UEFI용 메인보드 모두에 적용 가능한 듀얼 부팅 USB 제작 방법을 소개하였다.
 
-두 분의 가이드 대로 직접 USB를 제작해본 결과, 나에게는 RUFUS보다는 UltraISO를 이용하여 듀얼 부팅용 USB를 제작하는 것이 더 적합하였다. RUFUS를 이용하는 제작한 부팅용 USB는 UEFI용 메인보드로의 첫 번째 접근 이후로는 "Could not locate '\efi\boot\bootx64.efi': [14] Not Found"라는 Error를 발생시켜 부팅이 되지 않았다.
+두 가지 가이드를 바탕으로 직접 듀얼 부팅용 USB를 제작해본 결과, 나에게는 RUFUS보다는 UltraISO 기반의 방법이 더 적합하였다. RUFUS 기반의 듀얼 부팅용 USB는 UEFI용 메인보드로의 첫 번째 접근 이후에는 
+
+`
+Could not locate '\efi\boot\bootx64.efi': [14] Not Found
+`
+
+라는 Error를 발생시켜 실제 부팅을 할 수 없었다.
 
 
 # 공장 초기화
