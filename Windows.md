@@ -13,7 +13,6 @@
 ## Windows 10 PE
 [정리남](https://xsns.tistory.com/28)의 PE를 사용한다. 
 
-
 # 듀얼 부팅 USB 제작 방법
 [모바일랩](https://www.youtube.com/watch?v=4QxBhwNGTFQ)님은 RUFUS를 이용하여 BIOS와 UEFI용 메인보드 모두에 적용 가능한 듀얼 부팅 USB 제작 방법을 소개하였다.  
 [이후근](https://blog.naver.com/metalfor/220646824575)님은 UltraISO를 이용하여 BIOS와 UEFI용 메인보드 모두에 적용 가능한 듀얼 부팅 USB 제작 방법을 소개하였다.
@@ -32,5 +31,19 @@ Could not locate '\efi\boot\bootx64.efi': [14] Not Found
 
 # ZBOX의 Windows10 x64 Home 최적화
 
-[RDP Wrapper](https://github.com/stascorp/rdpwrap/releases)는 외부에서 원격을 사용할 수 있게 패치를 해주는 프로그램이다. 
+## 원격 데스크톱 연결
+[코예커플](https://blog.naver.com/aiwositai?Redirect=Log&logNo=221290073233&from=postView)님의 가이드에 따라 원격 데스트콥을 연결한다. 그리고 공유기의 포트 포워딩을 다음과 같이 설정한다. 
+규칙이름 : ZBOX-RemoteControl
+내부 IP 주소 (서버 PC) : ZBOX-BEN의 내부 아이피
+프로토콜 : ALL
+포트번호(외부) : 4000 ~ 4000
+포트번호(내부) : 3389 ~ 3389
 
+그리고 동적 DDNS를 다음과 같이 설정을 저장하고 새로 고침한다.
+사용 여부 : 사용함
+사용자 이름 : spes
+DDNS 도메인 주소 : spes.gonetis.com
+
+외부 네트워크에서 아래의 주소로 원격 데스크톱 접속이 가능한지 테스트 한다.
+spes.gonetis.com:400
+ 
