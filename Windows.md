@@ -29,3 +29,8 @@ Could not locate '\efi\boot\bootx64.efi': [14] Not Found
 
 # 공장 초기화
 윈도우 10은 [PC 초기화](https://support.microsoft.com/ko-kr/help/4026528/windows-10-reset-or-reinstall) 기능을 제공한다. PC 초기화는 윈도우 10의 복구 옵션 중 하나로, DVD 또는 USB와 같은 외장 복구 드라이버를 사용하지 않는 이상 내부 드라이버 내에 복구 파티션이 구축되어 있어야 가능하다. 일반적으로 완제품 PC에는 제조사에서 해당 PC에 대한 장치 드라이버를 설정한 복구 파티션이 포함된다. 따라서 완제품 PC를 사용할 때 윈도우 버전을 바꾸지 않는 이상 복구 파티션을 지우지 말자. 만약 디스크 용량 부족이나 윈도우 버전 변경으로 인해 복구 파티션을 지워야 한다면, [정성태](https://www.sysnet.pe.kr/Default.aspx?mode=2&sub=0&detail=1&wid=11209) 의 글을 참고하자. 
+
+# ZBOX의 Windows10 x64 Home 최적화
+
+[RDP Wrapper](https://github.com/stascorp/rdpwrap/releases)는 외부에서 원격을 사용할 수 있게 패치를 해주는 프로그램이다. 
+
