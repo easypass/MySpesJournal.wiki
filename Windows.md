@@ -62,5 +62,7 @@ spes.gonetis.com:4000
 
 
 # 절전 모드 해제
-[사과나무](http://blog.naver.com/PostView.nhn?blogId=fineday365&logNo=100200619872)의 가이드 중 **3) 절전모드 해제** 과정을 따라하여 ZBOX-BEN의 절전 모드를 해제한다.
+[사과나무](http://blog.naver.com/PostView.nhn?blogId=fineday365&logNo=100200619872)의 가이드 중 **3) 절전모드 해제** 과정을 따라하면 ZBOX-BEN의 절전 모드를 해제할 수 있다.
+
+
  
