@@ -65,4 +65,11 @@ spes.gonetis.com:4000
 [사과나무](http://blog.naver.com/PostView.nhn?blogId=fineday365&logNo=100200619872)의 가이드 중 **3) 절전모드 해제** 과정을 따라하면 ZBOX-BEN의 절전 모드를 해제할 수 있다.
 
 
+# 저사양 PC 윈도우즈10 최적화
+[IT ERROR FIX](https://itfix.tistory.com/141)님의 가이드 대로 최적화를 진행한다.
+[익스트림 매뉴얼](https://extrememanual.net/4225)님의 가이드 대로 최적화를 진행한다.
+[Zekes](https://zekesnote.tistory.com/1360)님의 가이드 대로 최적화를 진행한다.
+[IT ERROR FIX](https://itfix.tistory.com/117)이 알려주신 Windows Optimizer Service를 이용하여 최적화를 진행한다.
+
+
  
