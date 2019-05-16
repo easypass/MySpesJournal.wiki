@@ -25,5 +25,6 @@ MySQL 설치는 [PSEG](http://pseg.or.kr/pseg/infoinstall/2975)와 [M00min](http
 
 [1](https://stackoverflow.com/questions/48518242/how-can-i-solve-error-innodb-operating-system-error-number-87-in-a-file-oper?noredirect=1&lq=1)
 [2](https://linuking.com/GNHome/LinuxEtc/3932)
-[3](https://aspdotnet.tistory.com/2101
+[3](https://aspdotnet.tistory.com/2101)
+[4](https://hongjinseob.wordpress.com/2017/10/24/redmine-3-4-3-%EC%84%A4%EC%B9%98/)
 
