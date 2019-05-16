@@ -1,3 +1,10 @@
+# Redmine 설치판
+Redmine은 
+
+[Redmine](http://www.redmine.org/)
+
+[REDMINE 커뮤니티](http://www.redmine.or.kr/projects/community/wiki/Redmine_%EC%84%A4%EC%B9%98_%EB%B0%8F_%EC%82%AC%EC%9A%A9%EB%B2%95)
+
 
 # Redmine windows10 설치
 전체 설치 순서는 [PSEG](http://pseg.or.kr/pseg/infoinstall/2975)님의 가이드를 따른다.
