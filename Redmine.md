@@ -98,7 +98,7 @@ MySQL 설치는 [PSEG](http://pseg.or.kr/pseg/infoinstall/2975)와 [M00min](http
 1. 프롬프트에서 "ruby dk.rb init" 명령어를 입력하고 실행한다.
 1. 프롬프트에서 "notepad config.yml" 명령어를 입력하고 실행한다. 
 1. config.yml 파일에서 가장 하단에 Ruby의 설치 경로 "- C:\Ruby"를 추가하고 저장한다.
-1. 프롬프트에서 "rub dk.rb install" 명령어를 입력하고 실행한다.
+1. 프롬프트에서 "ruby dk.rb install" 명령어를 입력하고 실행한다.
 1. "제어판>시스템>고급 시스템 설정>고급 탭>환경 변수>시스템 변수"로 이동 후에 시스템 변수 Path에 DevKit의 실행 경로 "C:\DevKit\bin"을 등록한다.
 
 ## Redmine 설치
