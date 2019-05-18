@@ -132,6 +132,17 @@ MySQL 설치는 [PSEG](http://pseg.or.kr/pseg/infoinstall/2975)와 [M00min](http
 1. 프롬프트를 Redmine 설치 경로 "C:\Redmin"으로 이동하고 "bundle exec rails server webrick -b 192.168.1.2 -p 8080 -e production" 명령어를 실행한다.
 
 
+## Redmine 자동 실행
+1. 배치파일을 만든다.
+
+`set PATH=C:\Ruby\bin;%PATH%`
+`cd /D "C:\Redmine"`
+`cmd/k bundle exec rails server webrick -b 192.168.1.2 -p 8080 -e production`
+
+2. [](https://iamaman.tistory.com/2095)님의 가이드에 따라 예약 작업으로 등록한다.
+
+
+
 
 
 
