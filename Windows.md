@@ -71,5 +71,7 @@ spes.gonetis.com:4000
 [Zekes](https://zekesnote.tistory.com/1360)님의 가이드 대로 최적화를 진행한다.
 [IT ERROR FIX](https://itfix.tistory.com/117)이 알려주신 Windows Optimizer Service를 이용하여 최적화를 진행한다.
 
+[세레스](https://prolite.tistory.com/1144)님의 가이드는 윈도우 사용자 정보를 C 드라이버에서 다른 곳으로 옮길 수 있는 정보를 제공한다.
+
 
  
