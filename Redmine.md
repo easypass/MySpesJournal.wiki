@@ -78,8 +78,8 @@ MySQL 설치는 [PSEG](http://pseg.or.kr/pseg/infoinstall/2975)와 [M00min](http
 1. 프롬프트에서 암호 입력을 원한다면 위의 ZBOX.err 파일에서 확인된 비밀번호를 입력한다.
 1. 프롬프트에서 "ALTER USER 'root'@'localhost' IDENTIFIED BY 'root';" 명령어를 입력하여 자신의 MySQL 비밀번호를 root로 변경한다.
 1. Redmine에서 사용할 데이터베이스(redmine)를 생성하기 위해 프롬프트에서 "create database redmine character set utf8;" 명령어를 입력하고 실행한다.
-1. Redmine에서 사용할 사용자(redmine)를 생성하기 위해 프롬프트에서 "create user 'redmine'@'127.0.0.1' identified by 'redmine';" 명령어를 입력하고 생성한다.
-1. 사용자(redmine)에게 데이터베이스(redmine)에 대한 모든 권한을 부여하기 위해 프롬프트에서 "grant all privileges on redmine.* to 'redmine'@'127.0.0.1';" 명령어를 입력하고 실행한다.
+1. Redmine에서 사용할 사용자(redmine)를 생성하기 위해 프롬프트에서 "create user 'redmine'@'localhost' identified by 'redmine';" 명령어를 입력하고 생성한다.
+1. 사용자(redmine)에게 데이터베이스(redmine)에 대한 모든 권한을 부여하기 위해 프롬프트에서 "grant all privileges on redmine.* to 'redmine'@'localhost';" 명령어를 입력하고 실행한다.
 
 
 ## Ruby 설치
@@ -108,8 +108,8 @@ MySQL 설치는 [PSEG](http://pseg.or.kr/pseg/infoinstall/2975)와 [M00min](http
 1. 관리자권한으로 cmd 명령프롬프트를 실행하고 Redmine의 경로 "C:\Redmine\config"으로 이동한다.
 1. 프롬프트에서 "copy database.yml.example database.yml" 명령어를 입력하고 실행한다.
 1. 프롬프트에서 "notepad database.yml" 명령어를 입력하고 실행한다.
-1. database.yml 파일에서 "development:"와 "test:" 영역을 모두 #으로 주석처리한다. "production:" 영역에서 host의 값을 localhost에서 127.0.0.1로 수정한다. username의 값을 root에서 redmine으로 수정한다. password의 값을 ""에서 redmine으로 수정한다. 그리고 저장한다.
-1. 프롬프트에서 경로를 "C:\Redmin"으로 이동한다.
+1. database.yml 파일에서 "development:"와 "test:" 영역을 모두 #으로 주석처리한다. "production:" 영역에서 host의 값을 localhost로 수정한다. username의 값을 redmine으로 수정한다. password의 값을 redmine으로 수정한다. 그리고 저장한다.
+1. 프롬프트에서 경로를 "C:\Redmine"으로 이동한다.
 1. 프롬프트에서 "bundle install –-without development test postgresql sqlite rmagick" 명령어를 입력하고 실행한다.
 1. 프롬프트에서 "gem install mysql2" 명령어를 입력하고 실행한다.
 1. [MySQL Connectors](https://downloads.mysql.com/archives/c-c/)에서 [64bit](https://downloads.mysql.com/archives/get/file/mysql-connector-c-6.1.11-winx64.zip)을 다운받는다.
@@ -121,7 +121,7 @@ MySQL 설치는 [PSEG](http://pseg.or.kr/pseg/infoinstall/2975)와 [M00min](http
 ## Redmine 내부 실행 (테스트)
 1. 관리자권한으로 cmd 명령프롬프트를 실행하고 Redmine 설치 경로 "C:\Redmine"으로 이동한다.
 1. 프롬프트에서 "bundle exec rails server webrick -e production" 명령어를 입력하고 실행한다.
-1. 웹브라우저에서 "127.0.0.1:3000"입력하고 초기 화면이 나오도록 대기한다.
+1. 웹브라우저에서 "localhost:3000"입력하고 초기 화면이 나오도록 대기한다.
 1. Redmine 초기 화면이 나오면 사용자명은 admin으로, 패스워드는 admin으로 입장한다.
 1. admin의 패스워드를 바꾸라는 화면이 나오면 원하는 패스워드로 변경한다.
 
@@ -132,18 +132,33 @@ MySQL 설치는 [PSEG](http://pseg.or.kr/pseg/infoinstall/2975)와 [M00min](http
 1. 프롬프트를 Redmine 설치 경로 "C:\Redmin"으로 이동하고 "bundle exec rails server webrick -b 192.168.1.2 -p 8080 -e production" 명령어를 실행한다.
 
 
-## Redmine 자동 실행
+## Redmine 서버 자동 실행
 1. 배치파일을 만든다.
 
-`set PATH=C:\Ruby\bin;%PATH%`
-`cd /D "C:\Redmine"`
-`cmd/k bundle exec rails server webrick -b 192.168.1.2 -p 8080 -e production`
+  `@echo off`
+  `set PATH=C:\Ruby\bin;%PATH%`
+  `cd /D "C:\Redmine"`
+  `echo Start...`
+  `bundle exec rails server webrick -b 192.168.1.2 -p 8080 -e production`
+  `echo Running...`
 
-2. [](https://iamaman.tistory.com/2095)님의 가이드에 따라 예약 작업으로 등록한다.
+1. [](https://iamaman.tistory.com/2095)님의 가이드에 따라 예약 작업으로 등록한다.
+1. [](https://writingdeveloper.tistory.com/287)님의 가이드에 따라 윈도우 예약 작업으로 등록한다.
 
 
 
+## Redmine 데이터베이스 자동 백업
+1. 배치파일을 만든다.
 
+  `@echo off`
+  `set HOUR=%time:~0,2%`
+  `set MINUTE=%time:~3,2%`
+  `set SECOND=%time:~6,2%`
+  `echo Running dump...`
+  `C:\MySQL\bin\mysqldump -uredmine -predmine --result-file="E:\SystemBackup\MySQLBackup\%DATE% %HOUR%시 %MINUTE%분 %SECOND%초.sql" 데이터베이스명`
+  `echo Done!`
+
+1. [](https://writingdeveloper.tistory.com/287)님의 가이드에 따라 윈도우 예약 작업으로 등록한다.
 
 
 
