@@ -142,8 +142,8 @@ MySQL 설치는 [PSEG](http://pseg.or.kr/pseg/infoinstall/2975)와 [M00min](http
   `bundle exec rails server webrick -b 192.168.1.2 -p 8080 -e production`
   `echo Running...`
 
-1. [](https://iamaman.tistory.com/2095)님의 가이드에 따라 예약 작업으로 등록한다.
-1. [](https://writingdeveloper.tistory.com/287)님의 가이드에 따라 윈도우 예약 작업으로 등록한다.
+2. [님](https://iamaman.tistory.com/2095)님의 가이드에 따라 예약 작업으로 등록한다.
+2. [님](https://writingdeveloper.tistory.com/287)님의 가이드에 따라 윈도우 예약 작업으로 등록한다.
 
 
 
@@ -158,7 +158,7 @@ MySQL 설치는 [PSEG](http://pseg.or.kr/pseg/infoinstall/2975)와 [M00min](http
   `C:\MySQL\bin\mysqldump -uredmine -predmine --result-file="E:\SystemBackup\MySQLBackup\%DATE% %HOUR%시 %MINUTE%분 %SECOND%초.sql" 데이터베이스명`
   `echo Done!`
 
-1. [](https://writingdeveloper.tistory.com/287)님의 가이드에 따라 윈도우 예약 작업으로 등록한다.
+1. [님](https://writingdeveloper.tistory.com/287)님의 가이드에 따라 윈도우 예약 작업으로 등록한다.
 
 
 
