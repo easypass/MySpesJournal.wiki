@@ -73,5 +73,6 @@ spes.gonetis.com:4000
 
 [세레스](https://prolite.tistory.com/1144)님의 가이드는 윈도우 사용자 정보를 C 드라이버에서 다른 곳으로 옮길 수 있는 정보를 제공한다.
 
+[Total Fix](https://slic.tistory.com/1428)님은 윈도우 업데이트 자료의 다운로드 경로를 다른 곳으로 변경할 수 있는 가이드를 제공한다.
 
  
