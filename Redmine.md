@@ -118,7 +118,7 @@ MySQL 설치는 [PSEG](http://pseg.or.kr/pseg/infoinstall/2975)와 [M00min](http
 1. 프롬프트에서 "rake db:migrate RAILS_ENV=production" 명령어를 입력하고 실행한다.
 1. Redmine을 한글로 설정하기 위해 프롬프트에서 "rake redmine:load_default_data RAILS_ENV=production" 명령어를 입력하고 실행한다. 그리고 입력 요청에 ko를 입력한다.
 
-## Redmine 내부 실행
+## Redmine 내부 실행 (테스트)
 1. 관리자권한으로 cmd 명령프롬프트를 실행하고 Redmine 설치 경로 "C:\Redmine"으로 이동한다.
 1. 프롬프트에서 "bundle exec rails server webrick -e production" 명령어를 입력하고 실행한다.
 1. 웹브라우저에서 "127.0.0.1:3000"입력하고 초기 화면이 나오도록 대기한다.
@@ -126,6 +126,11 @@ MySQL 설치는 [PSEG](http://pseg.or.kr/pseg/infoinstall/2975)와 [M00min](http
 1. admin의 패스워드를 바꾸라는 화면이 나오면 원하는 패스워드로 변경한다.
 
 ## Redmine 외부 실행
+1. Redmine이 설치된 PC의 아이피<Ex)192.168.1.2>를 확인하기 위해 관리자권한으로 cmd 명령프롬프트를 실행하고 "ipconfig /all" 명령어를 실행한다.
+1. "제어판>Windows 방화벽>고급 설정"으로 이동 후에 TCP Port 8080에 대한 인바운드 규칙 "Redmine Web Port"을 생성한다.
+1. 공유기 설정에서 Redmine이 설치된 PC 아이피/포트에 대해 포트 8080으로 포트포워드를 설정한다.
+1. 프롬프트를 Redmine 설치 경로 "C:\Redmin"으로 이동하고 "bundle exec rails server webrick -b 192.168.1.2 -p 8080 -e production" 명령어를 실행한다.
+
 
 
 
