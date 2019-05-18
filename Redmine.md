@@ -28,3 +28,5 @@ MySQL 설치는 [PSEG](http://pseg.or.kr/pseg/infoinstall/2975)와 [M00min](http
 [3](https://aspdotnet.tistory.com/2101)
 [4](https://hongjinseob.wordpress.com/2017/10/24/redmine-3-4-3-%EC%84%A4%EC%B9%98/)
 
+
+[홍진섭](https://hongjinseob.wordpress.com/2017/10/24/redmine-3-4-3-%EC%84%A4%EC%B9%98/)
