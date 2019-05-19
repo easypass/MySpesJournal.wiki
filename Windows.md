@@ -4,6 +4,8 @@
 
 [2. 설치 환경](#설치-환경)
 
+[2.1. 부팅 USB](##부팅-USB)
+
 [3. Windows 종류](#windows-종류)
 
 [3.1. Windows PE](##windows-pe)
@@ -11,6 +13,8 @@
 [3.2. Windows 10](##windows-10)
 
 [4. 내 컴퓨터 셋팅](#내-컴퓨터-셋팅)
+
+[4.1 ZBOX](#ZBOX)
 
 
 ***
@@ -79,7 +83,10 @@ Windows 10은 [PC 초기화](https://support.microsoft.com/ko-kr/help/4026528/wi
 
 # 내 컴퓨터 셋팅
 
-## ZBOX의 Windows 10 x64 Home 최적화
+## ZBOX
+
+ZBOX는 Windows 10 x64 Home 이 완제품 PC의 사양이다. 따라서 Windows 10 x64 Home 버전에 대해 셋팅을 진행한다.
+
 
 ### 원격 데스크톱 연결
 
