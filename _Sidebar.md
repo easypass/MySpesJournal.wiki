@@ -5,4 +5,5 @@
   * [주식 거래](https://github.com/easypass/MySpesJournal/wiki/%EC%A3%BC%EC%8B%9D-%EA%B1%B0%EB%9E%98)
   * [Windows](https://github.com/easypass/MySpesJournal/wiki/Windows)
   * [Redmine](https://github.com/easypass/MySpesJournal/wiki/Redmine)
+  * [Anaconda](https://github.com/easypass/MySpesJournal/wiki/Anaconda)
 
