@@ -7,4 +7,6 @@
   * [Redmine](https://github.com/easypass/MySpesJournal/wiki/Redmine)
   * [Anaconda](https://github.com/easypass/MySpesJournal/wiki/Anaconda)
   * [Sublime Text](https://github.com/easypass/MySpesJournal/wiki/Sublime-Text)
+  * [Telegram Bot](https://github.com/easypass/MySpesJournal/wiki/Telegram)
+
 
